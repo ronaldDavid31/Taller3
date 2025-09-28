@@ -1,0 +1,72 @@
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 20px;
+}
+
+td {
+    vertical-align: top;
+    width: 33.33%;
+}
+
+.carta {
+    border: 1px solid #ccc;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+
+}
+
+.carta img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.carta h3 {
+    font-weight: bold;
+    margin: 0 0 10px 0;
+
+}
+
+.carta p {
+    margin: 0 0 15px 0;
+
+
+}
+
+.carta button {
+    background-color: #666;
+    color: white;
+    border: none;
+    padding: 8px 0;
+    width: 100%;
+ font-weight: bold;
+
+}
+
+
+
+
+.carta.larga {
+    width: 100%;
+}
+
+.contenedor-boton {
+            text-align: center;      
+            margin-bottom: 32px;    
+             
+        }
+
+
+        .boton-volver {
+            display: inline-block;    
+            background-color: #666; 
+            color: white;             
+            padding: 12px 24px;       
+            border-radius: 8px;      
+            text-decoration: none;   
+            font-weight: bold;         
+            border: none;             
+            
+          }

@@ -1,0 +1,239 @@
+
+body {
+  color: #111;
+  background-color: #fff;
+  line-height: 1.5;
+}
+
+.contenedor-principal {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.navegacion ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navegacion ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 14px;
+
+}
+
+.boton-iniciar-construccion {
+  background-color: #5850ec;
+  border: none;
+  color: #fff;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 5px;
+  font-size: 14px;
+
+}
+
+
+.seccion-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0 80px 0;
+  gap: 40px;
+}
+
+.contenido-texto {
+  flex: 1;
+  max-width: 540px;
+}
+
+.contenido-texto h1 {
+  font-size: 42px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  color: #111;
+}
+
+.contenido-texto p {
+  font-size: 16px;
+  color: #6d6d6d;
+  margin-bottom: 30px;
+}
+
+.contenido-texto .boton-iniciar-construccion {
+  padding: 14px 40px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.contenido-imagen {
+  flex: 1;
+  max-width: 540px;
+}
+
+.contenido-imagen img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+}
+
+
+.seccion-cuentatuhistoria {
+  text-align: center;
+  padding-bottom: 70px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.seccion-cuentatuhistoria h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.seccion-cuentatuhistoria p {
+  color: #6d6d6d;
+  font-size: 16px;
+  margin-bottom: 48px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contenedor-historias {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.historia-porque,
+.historia-que,
+.historia-como {
+  flex: 1;
+  max-width: 280px;
+  text-align: center;
+}
+
+.historia-porque img,
+.historia-que img,
+.historia-como img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.historia-porque h3,
+.historia-que h3,
+.historia-como h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+.historia-porque p,
+.historia-que p,
+.historia-como p {
+  color: #6d6d6d;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+
+.seccion-servicios {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 100px;
+}
+
+.servicio {
+  background-color: #f4f4f9;
+  flex: 1;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.servicio h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.servicio p {
+  font-size: 15px;
+  color: #6d6d6d;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.boton-leer-mas {
+  background-color: #5850ec;
+  border: none;
+  color: white;
+  padding: 12px 28px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 8px;
+  text-transform: uppercase;
+}
+
+
+@media (max-width: 900px) {
+  .seccion-principal {
+    flex-direction: column;
+  }
+  
+  .contenido-texto,
+  .contenido-imagen {
+    max-width: 100%;
+  }
+  
+  .contenedor-historias {
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .seccion-servicios {
+    flex-direction: column;
+  }
+}
+
+.contenedor-boton {
+            text-align: center;      
+            margin-bottom: 32px;    
+             
+        }
+
+
+        .boton-volver {
+            display: inline-block;    
+            background-color: #5850ec; 
+            color: white;             
+            padding: 12px 24px;       
+            border-radius: 8px;      
+            text-decoration: none;   
+            font-weight: bold;         
+            border: none;             
+            
+          }
